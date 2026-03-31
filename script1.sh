@@ -1,5 +1,5 @@
 #!/bin/bash
-STUDENT_NAME="Your Name"
+STUDENT_NAME="Pratham"
 SOFTWARE_CHOICE="Git"
 KERNEL=$(uname -r)
 USER_NAME=$(whoami)
